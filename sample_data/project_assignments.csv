@@ -1,0 +1,9 @@
+project_id,project_name,employee_id,role,start_date,end_date,tech_stack
+P001,Customer Portal,E001,Lead Developer,2022-01-01,2022-06-30,"Python,React,AWS,PostgreSQL"
+P001,Customer Portal,E002,Tech Lead,2022-01-01,2022-06-30,"Python,React,AWS,PostgreSQL"
+P002,ML Pipeline,E003,Data Scientist,2022-03-01,2022-09-30,"Python,TensorFlow,Kubernetes,AWS"
+P002,ML Pipeline,E001,Backend Developer,2022-03-01,2022-09-30,"Python,TensorFlow,Kubernetes,AWS"
+P003,Infrastructure Migration,E004,Lead Engineer,2022-06-01,2022-12-31,"Kubernetes,Docker,Terraform,AWS"
+P003,Infrastructure Migration,E002,Architect,2022-06-01,2022-12-31,"Kubernetes,Docker,Terraform,AWS"
+P004,Mobile App,E001,Backend Developer,2023-01-01,2023-06-30,"Python,FastAPI,PostgreSQL,Docker"
+P004,Mobile App,E005,Product Lead,2023-01-01,2023-06-30,"Python,FastAPI,PostgreSQL,Docker"

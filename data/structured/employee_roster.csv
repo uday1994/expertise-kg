@@ -1,0 +1,6 @@
+employee_id,name,email,department,title,hire_date,employment_status,location
+EMP001,John Doe,john.doe@company.com,Engineering,Senior Software Engineer,2020-03-15,Active,New York
+EMP002,Sarah Smith,sarah.smith@company.com,Data Science,Machine Learning Engineer,2021-06-01,Active,San Francisco
+EMP003,Mike Johnson,mike.johnson@company.com,DevOps,DevOps Lead,2019-08-20,Active,Austin
+EMP004,Lisa Chen,lisa.chen@company.com,Engineering,Full Stack Developer,2022-01-10,Active,Seattle
+EMP005,David Kim,david.kim@company.com,Data Science,Data Scientist,2021-11-15,Active,Boston

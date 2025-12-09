@@ -1,0 +1,4 @@
+{
+  "kind_of_graph": "expertise location system",
+  "description": "The primary objectives of this system are to find experts quickly, validate their skills against actual project work, predict future skill needs, and identify knowledge risks. The key use cases include rapidly locating experts within minutes, verifying claimed skills through project assignments and certifications, anticipating future skill requirements, and assessing potential knowledge risks if key personnel leave. The system will serve HR managers and team leads, utilizing data from employee resumes, project assignments, and certifications. Special requirements include a high level of automation in predictions and risk assessments. Success will be measured by the speed and accuracy of expert identification, the reliability of skill validation, and the effectiveness of future skill and risk predictions."
+}

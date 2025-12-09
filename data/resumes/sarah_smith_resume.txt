@@ -1,0 +1,17 @@
+SARAH SMITH
+Machine Learning Engineer
+sarah.smith@company.com
+
+SKILLS
+Python, TensorFlow, PyTorch, Machine Learning, ML, NLP, Deep Learning, 
+Scikit-learn, Pandas, NumPy, SQL, AWS, Docker, Data Science, Analytics
+
+EXPERIENCE
+ML Engineer at AI Solutions Corp (2021-Present)
+- Built NLP models for sentiment analysis
+- Deployed ML models to production
+- Created MLOps pipelines
+
+CERTIFICATIONS
+- TensorFlow Developer Certificate
+- AWS Machine Learning Specialty

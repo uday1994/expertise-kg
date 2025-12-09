@@ -1,0 +1,89 @@
+{
+  "nodes": {
+    "Person": {
+      "label": "Person",
+      "unique_property": "employee_id",
+      "properties": ["employee_id", "name", "email", "department", "title", "hire_date", "employment_status", "location"],
+      "source_file": "structured/employee_roster.csv",
+      "description": "Represents employees"
+    },
+    "Skill": {
+      "label": "Skill",
+      "unique_property": "skill_name",
+      "properties": ["skill_name", "category", "skill_id"],
+      "source_file": "derived",
+      "description": "Represents skills"
+    },
+    "Project": {
+      "label": "Project",
+      "unique_property": "project_id",
+      "properties": ["project_id", "project_name", "start_date", "end_date", "status"],
+      "source_file": "structured/project_assignments.csv",
+      "description": "Represents projects"
+    },
+    "Certification": {
+      "label": "Certification",
+      "unique_property": "cert_id",
+      "properties": ["cert_id", "cert_name", "issuing_org", "obtained_date", "expiry_date", "status", "verification_url"],
+      "source_file": "certifications/certifications.csv",
+      "description": "Represents certifications"
+    },
+    "RFP": {
+      "label": "RFP",
+      "unique_property": "rfp_id",
+      "properties": ["rfp_id", "rfp_name", "client", "due_date", "status"],
+      "source_file": "structured/rfp_requirements.csv",
+      "description": "Represents RFPs"
+    }
+  },
+  "relationships": {
+    "CLAIMS_SKILL": {
+      "relationship_type": "CLAIMS_SKILL",
+      "from_node_label": "Person",
+      "to_node_label": "Skill",
+      "properties": ["source", "confidence_score"],
+      "source_file": "resumes/*",
+      "description": "Person claims skill"
+    },
+    "WORKED_ON": {
+      "relationship_type": "WORKED_ON",
+      "from_node_label": "Person",
+      "to_node_label": "Project",
+      "properties": ["role", "start_date", "end_date", "hours_worked", "contribution_score"],
+      "source_file": "structured/project_assignments.csv",
+      "description": "Person worked on project"
+    },
+    "HAS_CERTIFICATION": {
+      "relationship_type": "HAS_CERTIFICATION",
+      "from_node_label": "Person",
+      "to_node_label": "Certification",
+      "properties": ["obtained_date", "status"],
+      "source_file": "certifications/certifications.csv",
+      "description": "Person has certification"
+    },
+    "CERTIFIES_SKILL": {
+      "relationship_type": "CERTIFIES_SKILL",
+      "from_node_label": "Certification",
+      "to_node_label": "Skill",
+      "properties": ["proficiency_level"],
+      "source_file": "derived",
+      "description": "Certification validates skill"
+    },
+    "REQUIRED_SKILL": {
+      "relationship_type": "REQUIRED_SKILL",
+      "from_node_label": "Project",
+      "to_node_label": "Skill",
+      "properties": ["importance"],
+      "source_file": "derived",
+      "description": "Project required skill"
+    },
+    "REQUIRES_SKILL": {
+      "relationship_type": "REQUIRES_SKILL",
+      "from_node_label": "RFP",
+      "to_node_label": "Skill",
+      "properties": ["required_proficiency", "number_needed", "criticality"],
+      "source_file": "structured/rfp_requirements.csv",
+      "description": "RFP requires skill"
+    }
+  }
+}

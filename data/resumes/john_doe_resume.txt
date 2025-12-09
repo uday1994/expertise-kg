@@ -1,0 +1,18 @@
+JOHN DOE
+Senior Software Engineer
+john.doe@company.com
+
+SKILLS
+Python, Java, JavaScript, SQL, AWS, Docker, Kubernetes, React, Django, Flask, 
+Spring Boot, PostgreSQL, MongoDB, Redis, Microservices, REST API, Git, Jenkins, 
+Terraform, Ansible, Agile, Scrum, CI/CD
+
+EXPERIENCE
+Senior Software Engineer at TechCorp Inc (2020-Present)
+- Built microservices with Python and AWS
+- Led cloud migration project
+- Mentored junior engineers
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator

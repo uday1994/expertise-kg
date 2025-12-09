@@ -1,0 +1,6 @@
+rfp_id,rfp_name,client,skill_required,required_proficiency,number_needed,criticality,due_date,status
+RFP001,Healthcare AI Platform,MediCare Inc,Machine Learning,Expert,2,Critical,2024-06-30,Pending
+RFP001,Healthcare AI Platform,MediCare Inc,Python,Advanced,3,Critical,2024-06-30,Pending
+RFP002,E-commerce Migration,ShopNow Ltd,AWS,Expert,2,Critical,2024-05-15,Pending
+RFP002,E-commerce Migration,ShopNow Ltd,Kubernetes,Advanced,1,Important,2024-05-15,Pending
+RFP003,Data Analytics Dashboard,FinTech Corp,SQL,Advanced,2,Important,2024-08-20,Won

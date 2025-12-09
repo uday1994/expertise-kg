@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="personGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a67d8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skillGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#48bb78;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#38a169;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="projectGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ed8936;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dd6b20;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="certGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9f7aea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#805ad5;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#718096"/>
+    </marker>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="550" fill="#f7fafc"/>
+  
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#1a202c">Expertise Knowledge Graph Schema</text>
+  <text x="450" y="58" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#718096">Multi-source validation pattern for skill verification</text>
+  
+  <!-- Main Schema Area -->
+  <rect x="30" y="75" width="540" height="380" rx="12" fill="white" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  
+  <!-- Person Node -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="180" width="140" height="90" rx="10" fill="url(#personGrad)"/>
+    <text x="130" y="215" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="white">Person</text>
+    <text x="130" y="235" text-anchor="middle" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.8)">employee_id</text>
+    <text x="130" y="248" text-anchor="middle" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.8)">name, email, dept</text>
+  </g>
+  
+  <!-- Skill Node -->
+  <g filter="url(#shadow)">
+    <rect x="380" y="95" width="140" height="80" rx="10" fill="url(#skillGrad)"/>
+    <text x="450" y="130" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="white">Skill</text>
+    <text x="450" y="150" text-anchor="middle" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.8)">skill_name, category</text>
+  </g>
+  
+  <!-- Project Node -->
+  <g filter="url(#shadow)">
+    <rect x="380" y="280" width="140" height="80" rx="10" fill="url(#projectGrad)"/>
+    <text x="450" y="315" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="white">Project</text>
+    <text x="450" y="335" text-anchor="middle" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.8)">project_id, dates</text>
+  </g>
+  
+  <!-- Certification Node -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="350" width="140" height="80" rx="10" fill="url(#certGrad)"/>
+    <text x="130" y="385" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="white">Certification</text>
+    <text x="130" y="405" text-anchor="middle" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.8)">cert_id, issuer</text>
+  </g>
+  
+  <!-- Relationship: Person -> Skill (CLAIMS_SKILL) -->
+  <path d="M 200 200 Q 290 130 375 135" stroke="#e53e3e" stroke-width="2.5" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="235" y="120" width="95" height="36" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="1"/>
+  <text x="282" y="135" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600" fill="#e53e3e">CLAIMS_SKILL</text>
+  <text x="282" y="149" text-anchor="middle" font-family="monospace" font-size="8" fill="#718096">conf: 0.3</text>
+  
+  <!-- Relationship: Person -> Project (WORKED_ON) -->
+  <path d="M 200 250 Q 290 300 375 310" stroke="#718096" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="240" y="265" width="80" height="24" rx="4" fill="white" stroke="#718096" stroke-width="1"/>
+  <text x="280" y="282" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#4a5568">WORKED_ON</text>
+  
+  <!-- Relationship: Project -> Skill (REQUIRED) -->
+  <path d="M 450 280 L 450 180" stroke="#718096" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="460" y="210" width="65" height="24" rx="4" fill="white" stroke="#718096" stroke-width="1"/>
+  <text x="492" y="227" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#4a5568">REQUIRED</text>
+  
+  <!-- Relationship: Person -> Certification (HAS_CERT) -->
+  <path d="M 130 270 L 130 345" stroke="#718096" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="65" y="295" width="100" height="24" rx="4" fill="white" stroke="#718096" stroke-width="1"/>
+  <text x="115" y="312" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" fill="#4a5568">HAS_CERTIFICATION</text>
+  
+  <!-- Relationship: Certification -> Skill (CERTIFIES) -->
+  <path d="M 200 370 Q 320 300 380 150" stroke="#718096" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <rect x="265" y="210" width="65" height="24" rx="4" fill="white" stroke="#718096" stroke-width="1"/>
+  <text x="297" y="227" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" fill="#4a5568">CERTIFIES</text>
+  
+  <!-- Validation Pattern Box -->
+  <g transform="translate(590, 85)">
+    <rect width="280" height="370" rx="12" fill="white" stroke="#48bb78" stroke-width="2" filter="url(#shadow)"/>
+    
+    <rect width="280" height="45" rx="12" fill="#48bb78"/>
+    <rect y="33" width="280" height="12" fill="#48bb78"/>
+    <text x="140" y="30" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="white">Multi-Source Validation</text>
+    
+    <!-- Validation Steps -->
+    <g transform="translate(20, 60)">
+      <!-- Step 1: Claimed -->
+      <rect width="240" height="55" rx="6" fill="#fff5f5" stroke="#feb2b2" stroke-width="1"/>
+      <circle cx="25" cy="27" r="15" fill="#e53e3e"/>
+      <text x="25" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="white">1</text>
+      <text x="55" y="22" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#c53030">CLAIMED</text>
+      <text x="55" y="38" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#718096">From resume/self-report</text>
+      <text x="200" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#e53e3e">0.3</text>
+      
+      <!-- Step 2: Proven -->
+      <g transform="translate(0, 65)">
+        <rect width="240" height="55" rx="6" fill="#fffaf0" stroke="#fbd38d" stroke-width="1"/>
+        <circle cx="25" cy="27" r="15" fill="#ed8936"/>
+        <text x="25" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="white">2</text>
+        <text x="55" y="22" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#c05621">+ PROVEN</text>
+        <text x="55" y="38" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#718096">Worked on project using skill</text>
+        <text x="200" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ed8936">+0.4</text>
+      </g>
+      
+      <!-- Step 3: Certified -->
+      <g transform="translate(0, 130)">
+        <rect width="240" height="55" rx="6" fill="#faf5ff" stroke="#d6bcfa" stroke-width="1"/>
+        <circle cx="25" cy="27" r="15" fill="#9f7aea"/>
+        <text x="25" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="white">3</text>
+        <text x="55" y="22" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#6b46c1">+ CERTIFIED</text>
+        <text x="55" y="38" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#718096">Has certification for skill</text>
+        <text x="200" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#9f7aea">+0.3</text>
+      </g>
+      
+      <!-- Divider -->
+      <line x1="0" y1="200" x2="240" y2="200" stroke="#e2e8f0" stroke-width="2"/>
+      
+      <!-- Result -->
+      <g transform="translate(0, 210)">
+        <rect width="240" height="60" rx="6" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+        <text x="120" y="25" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#276749">VALIDATED EXPERTISE</text>
+        <text x="120" y="48" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#48bb78">1.0</text>
+      </g>
+    </g>
+    
+    <!-- Confidence meter -->
+    <g transform="translate(20, 340)">
+      <text x="0" y="0" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#718096">Confidence:</text>
+      <rect x="65" y="-10" width="170" height="14" rx="7" fill="#e2e8f0"/>
+      <rect x="65" y="-10" width="170" height="14" rx="7" fill="#48bb78"/>
+      <text x="150" y="1" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="white">100%</text>
+    </g>
+  </g>
+  
+  <!-- Legend -->
+  <g transform="translate(50, 475)">
+    <rect width="800" height="55" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    
+    <circle cx="30" cy="27" r="10" fill="url(#personGrad)"/>
+    <text x="50" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Person</text>
+    
+    <circle cx="130" cy="27" r="10" fill="url(#skillGrad)"/>
+    <text x="150" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Skill</text>
+    
+    <circle cx="220" cy="27" r="10" fill="url(#projectGrad)"/>
+    <text x="240" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Project</text>
+    
+    <circle cx="320" cy="27" r="10" fill="url(#certGrad)"/>
+    <text x="340" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Certification</text>
+    
+    <line x1="450" y1="27" x2="480" y2="27" stroke="#e53e3e" stroke-width="2.5"/>
+    <text x="490" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Unvalidated claim</text>
+    
+    <line x1="620" y1="27" x2="650" y2="27" stroke="#718096" stroke-width="2"/>
+    <text x="660" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#4a5568">Validated relationship</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+cert_id,employee_id,employee_name,cert_name,issuing_org,obtained_date,expiry_date,status,verification_url
+CERT001,EMP001,John Doe,AWS Solutions Architect Associate,Amazon Web Services,2021-06-15,2024-06-15,Active,https://aws.amazon.com/verification/001
+CERT002,EMP001,John Doe,Certified Kubernetes Administrator,CNCF,2022-03-20,2025-03-20,Active,https://cncf.io/verify/002
+CERT003,EMP002,Sarah Smith,TensorFlow Developer Certificate,Google,2021-09-10,N/A,Active,https://tensorflow.org/verify/003
+CERT004,EMP002,Sarah Smith,AWS Machine Learning Specialty,Amazon Web Services,2022-11-05,2025-11-05,Active,https://aws.amazon.com/verification/004
+CERT005,EMP003,Mike Johnson,AWS DevOps Engineer Professional,Amazon Web Services,2020-07-12,2023-07-12,Expired,https://aws.amazon.com/verification/005

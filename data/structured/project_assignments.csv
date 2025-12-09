@@ -1,0 +1,7 @@
+employee_id,employee_name,project_id,project_name,role,start_date,end_date,hours_worked,contribution_score
+EMP001,John Doe,PROJ001,Cloud Migration,Lead Engineer,2023-01-15,2023-06-30,800,95
+EMP001,John Doe,PROJ002,API Gateway,Senior Developer,2023-07-01,2023-12-15,650,90
+EMP002,Sarah Smith,PROJ003,Customer Analytics,ML Engineer,2023-02-01,2023-08-30,720,92
+EMP002,Sarah Smith,PROJ004,Chatbot Development,Lead ML Engineer,2023-09-01,2024-03-15,580,88
+EMP003,Mike Johnson,PROJ001,Cloud Migration,DevOps Engineer,2023-01-15,2023-06-30,760,85
+EMP003,Mike Johnson,PROJ005,Infrastructure Automation,Lead DevOps,2023-07-15,2024-01-30,690,91

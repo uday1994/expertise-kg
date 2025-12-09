@@ -1,0 +1,18 @@
+{
+  "suggested_files": {
+    "structured_data": [
+      "structured/employee_roster.csv",
+      "structured/project_assignments.csv",
+      "structured/rfp_requirements.csv"
+    ],
+    "resumes": [
+      "resumes/john_doe_resume.txt",
+      "resumes/sarah_smith_resume.txt"
+    ],
+    "certifications": [
+      "certifications/certifications.csv"
+    ],
+    "other": []
+  },
+  "reasoning": "Files for multi-source validation"
+}

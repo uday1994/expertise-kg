@@ -1,0 +1,8 @@
+cert_id,employee_id,cert_name,issuing_org,obtained_date,expiry_date
+C001,E001,AWS Solutions Architect,Amazon,2022-05-10,2025-05-10
+C002,E001,Python Professional,Python Institute,2021-03-15,
+C003,E002,Kubernetes Administrator,CNCF,2022-08-20,2025-08-20
+C004,E002,AWS DevOps Professional,Amazon,2023-01-10,2026-01-10
+C005,E003,TensorFlow Developer,Google,2022-11-05,
+C006,E004,Docker Certified Associate,Docker,2021-07-15,2024-07-15
+C007,E004,AWS Solutions Architect,Amazon,2022-02-28,2025-02-28

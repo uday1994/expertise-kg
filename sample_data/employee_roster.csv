@@ -1,0 +1,6 @@
+employee_id,name,email,department,title,hire_date
+E001,Sarah Chen,sarah.chen@company.com,Engineering,Senior Developer,2020-03-15
+E002,John Smith,john.smith@company.com,Engineering,Tech Lead,2018-06-01
+E003,Maria Garcia,maria.garcia@company.com,Data Science,Data Scientist,2021-01-10
+E004,James Wilson,james.wilson@company.com,Engineering,DevOps Engineer,2019-09-20
+E005,Emily Brown,emily.brown@company.com,Product,Product Manager,2020-11-05
